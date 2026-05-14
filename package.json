@@ -1,0 +1,12 @@
+{
+  "name": "ngxhist",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Stream nginx status-code histogram CLI.",
+  "author": "Gavin H.",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/*.test.ts"
+  }
+}
